@@ -1,0 +1,6 @@
+".\Objects\main.obj",
+".\Objects\AiP33629.obj",
+".\Objects\Display.obj",
+".\Objects\Delay.obj" 
+TO ".\Objects\EVM_PGM_AiP33629_V1.0" 
+PRINT(".\Listings\EVM_PGM_AiP33629_V1.m51") RAMSIZE(256) 

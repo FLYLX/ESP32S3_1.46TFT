@@ -1,0 +1,53 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\ESP-IDF55\\v5.5.1\\esp-idf",
+  "idf.pythonInstallPath": "D:\\ESP-IDF55-TOOL\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM14",
+  "idf.toolsPathWin": "D:\\ESP-IDF55-TOOL",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "D:\\ESP-IDF55-TOOL\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=D:\\ESP-IDF55-TOOL\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "idf.flashType": "UART",
+  "files.associations": {
+    "esp_display_panel.hpp": "c",
+    "lv_demo_benchmark.h": "c",
+    "format": "cpp",
+    "thread": "cpp",
+    "lv_demo_music_list.h": "c",
+    "random": "c",
+    "bidi_switch_knob.h": "c",
+    "complex": "c",
+    "esp_bt_main.h": "c",
+    "wireless.c": "cpp",
+    "lv_demo_music_main.h": "c",
+    "wireless.h": "c",
+    "esp_gap_ble_api.h": "c",
+    "bta_api.h": "c",
+    "esp_bt_defs.h": "c",
+    "freertos.h": "c",
+    "stdio.h": "c",
+    "lv_demo_music.h": "c",
+    "lv_demos.h": "c",
+    "esp_lib_utils.h": "c",
+    "esp_log.h": "c",
+    "lvgl_v8_port.h": "c",
+    "ui_helpers.h": "c",
+    "ui.h": "c",
+    "ui_comp_hook.h": "c",
+    "cstdlib": "c",
+    "ui_events.h": "c",
+    "ui_menu_events.h": "c",
+    "ui_screen1.h": "c",
+    "menu_ui.h": "c",
+    "ui_screen2.h": "c"
+  }
+}
